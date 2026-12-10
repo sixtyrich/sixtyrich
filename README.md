@@ -1,47 +1,32 @@
-[tech_tools_anchor]: #
-[learning_now_anchor]: #learning-now
-[learning_next_anchor]: #learning-next
-
 <h1 align="center">✨ Something about me ✨</h1>
 
 <div align="center">
 
-<a href="https://www.instagram.com/riccardo__maio/">
-  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram Badge"/>
-</a>
-
+<a href="https://www.instagram.com/riccardo__maio/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram Badge"/></a>
 <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome Badge"/>
-
-<a href="https://www.linkedin.com/in/riccardo-maio/">
-  <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn Badge"/>
-</a>
+<a href="https://www.linkedin.com/in/riccardo-maio/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn Badge"/></a>
 
 <br><br>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&center=true&vCenter=true&size=28&duration=3000&pause=800&color=F4A261&width=550&lines=Hello%2C+I'm+Riccardo+Maio;Website+Developer" alt="Riccardo Maio Typing"/>
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&center=true&vCenter=true&size=28&duration=3000&pause=800&color=F4A261&width=550&lines=Hello%2C+I'm+Riccardo+Maio;Website+Developer" alt="Riccardo Maio Typing"/></a>
 
 </div>
 
 ---
 
-## 🛠  Coding Languages
-
-<a name="learning-now"></a>
+## 🛠 Coding Languages
 
 <p>
   <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff" />
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff" />
   <img alt="Javascript" src="https://img.shields.io/badge/-javascript-f7df1c?style=flat-square&logo=javascript&logoColor=black" />
   <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
   <img alt="c" src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" />
   <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-<a name="learning-next"></a>
+## 📖 What I am currently learning / improving on
 
-## 📖  What I am currently learning / improving on
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff"/>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black"/>
@@ -50,10 +35,6 @@
 ---
 
 ## 🚧 Some Projects
-- <a href="https://github.com/Thunder-webdev/DavinciDocs"><i>DavinciDocs</a>
-- <a href="https://github.com/sixtyrich/FlappyBird_inJS"><i>FlappyBird in JavaScript</a>
-- <a href="https://github.com/sixtyrich/regime-democratico"><i>Website of democratic countries</a>
-
-[tech_tools_anchor]: #bonjour--
-[learning_now_anchor]: #learning-now
-[learning_next_anchor]: #learning-next
+- [DavinciDocs](https://github.com/Thunder-webdev/DavinciDocs)
+- [FlappyBird in JavaScript](https://github.com/sixtyrich/FlappyBird_inJS)
+- [Website of democratic countries](https://github.com/sixtyrich/regime-democratico)
