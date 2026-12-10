@@ -35,6 +35,6 @@
 ---
 
 ## 🚧 Some Projects
-- [DavinciDocs](https://github.com/Thunder-webdev/DavinciDocs)
-- [FlappyBird in JavaScript](https://github.com/sixtyrich/FlappyBird_inJS)
-- [Website of democratic countries](https://github.com/sixtyrich/regime-democratico)
+-  <a href="https://github.com/Thunder-webdev/DavinciDocs"><i>DavinciDocs</a>
+-  <a href="https://github.com/sixtyrich/FlappyBird_inJS"><i>FlappyBird in JavaScript</a>
+-  <a href="https://github.com/sixtyrich/regime-democratico"><i>Website of democratic countries</a>
