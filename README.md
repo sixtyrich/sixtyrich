@@ -48,6 +48,8 @@
 &nbsp;
 [<img src="https://img.shields.io/badge/C%2B%2B-282C34?logo=cplusplus" alt="C++ logo" title="C++" height="25" />][learning_now_anchor]
 &nbsp;
+[<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux logo" title="C++" height="25" />][learning_now_anchor]
+&nbsp;
 
 ---
 
