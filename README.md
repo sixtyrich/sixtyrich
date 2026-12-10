@@ -52,9 +52,9 @@
 ---
 
 ## 🚧 Some Projects
-- <a href="https://github.com/Thunder-webdev/DavinciDocs"><i>DavinciDocs<\i></a>
-- <a href="https://github.com/sixtyrich/FlappyBird_inJS"><i>FlappyBird in JavaScript<\i></a>
-- <a href="https://github.com/sixtyrich/regime-democratico"><i>Website of democratic countries<\i></a>
+- <a href="https://github.com/Thunder-webdev/DavinciDocs"><i>DavinciDocs</a>
+- <a href="https://github.com/sixtyrich/FlappyBird_inJS"><i>FlappyBird in JavaScript</a>
+- <a href="https://github.com/sixtyrich/regime-democratico"><i>Website of democratic countries</a>
 
 [tech_tools_anchor]: #bonjour--
 [learning_now_anchor]: #learning-now
