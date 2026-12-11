@@ -1,11 +1,11 @@
 <!-- BANNER INIZIALE -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=Riccardo%20Maio&fontSize=55&fontAlignY=38&animation=twinkling&fontColor=fff&desc=Website%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=20" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:F4A261&height=205&section=header&text=Riccardo%20Maio&fontSize=54&fontAlignY=38&animation=twinkling&fontColor=fff&desc=Website%20Developer%20%7C%20Frontend%20%26%20Creative%20Coding&descAlignY=60&descSize=19" width="100%" alt="Header Banner"/>
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F4A261&center=true&vCenter=true&width=650&lines=Benvenuto+nel+mio+spazio+GitHub!+%F0%9F%9A%80;Costruisco+esperienze+web+moderne+e+veloci.;Attualmente+esploro+Python+%26+mondo+Linux+%F0%9F%90%A7" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=F4A261&center=true&vCenter=true&width=680&lines=Ciao!+Sono+Riccardo+Maio+%F0%9F%91%8B;Sviluppo+siti+web+curati,+veloci+e+accessibili;Dal+codice+pulito+all'automazione+con+GitHub+Actions" alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,13 +18,28 @@
 
 ---
 
-### 👨‍💻 Chi sono (in breve)
+## 👨‍💻 Chi Sono & Come Lavoro
+
+Sono **Riccardo Maio**, sviluppatore web con una forte attenzione per la chiarezza del codice, l'esperienza utente e la sperimentazione pratica. Mi piace partire da un'idea semplice e portarla fino a un prototipo o sito funzionante, curando sia l'estetica che la struttura tecnica.
 
 ```javascript
-const riccardo = {
+const developerProfile = {
+  nome: "Riccardo Maio",
   ruolo: "Website Developer",
-  posizione: "Italia 🇮🇹",
-  focusAttuale: ["Sviluppo Web", "Python", "Ambienti Linux"],
-  passioni: ["Clean Code", "UI/UX Design", "Open Source"],
-  obbiettivo: "Trasformare idee in progetti web reali e funzionali."
+  lingue: ["Italiano", "Inglese"],
+  competenzeAttuali: {
+    web: ["HTML5", "CSS3", "JavaScript"],
+    linguaggiGenerali: ["C", "Python (in corso)"],
+    sistemiEWorkflow: ["Linux", "Git", "GitHub Actions"]
+  },
+  cosaMiAppassiona: [
+    "Interfacce web responsive e curate nei dettagli",
+    "Giochi e progetti interattivi nel browser",
+    "Capire come funzionano le cose 'sotto il cofano' (C, Linux, automazione)"
+  ],
+  prossimiObiettivi: [
+    "Consolidare Python per script, automazione e backend",
+    "Approfondire l'uso quotidiano del terminale e di Linux",
+    "Costruire progetti web sempre più completi e strutturati"
+  ]
 };
