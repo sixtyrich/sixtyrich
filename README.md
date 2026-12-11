@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:f4a261&height=180&section=header&text=Riccardo%20Maio&fontSize=48&fontAlignY=38&fontColor=ffffff&desc=Website%20Developer&descAlignY=62&descSize=20" width="100%" alt="Riccardo Maio Banner"/>
+</div>
+
+<div align="center">
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&center=true&vCenter=true&size=30&duration=3000&pause=800&color=F4A261&width=600&lines=Ciao%2C+sono+Riccardo+Maio+%F0%9F%91%8B;Website+Developer;Tech+%26+Open+Source+Enthusiast" alt="Riccardo Maio Typing"/>
