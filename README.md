@@ -1,57 +1,30 @@
+<!-- BANNER INIZIALE -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=Riccardo%20Maio&fontSize=55&fontAlignY=38&animation=twinkling&fontColor=fff&desc=Website%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=20" width="100%" alt="Header Banner"/>
+</div>
 
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&center=true&vCenter=true&size=30&duration=3000&pause=800&color=F4A261&width=600&lines=Ciao%2C+sono+Riccardo+Maio+%F0%9F%91%8B;Website+Developer;Tech+%26+Open+Source+Enthusiast" alt="Riccardo Maio Typing"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F4A261&center=true&vCenter=true&width=650&lines=Benvenuto+nel+mio+spazio+GitHub!+%F0%9F%9A%80;Costruisco+esperienze+web+moderne+e+veloci.;Attualmente+esploro+Python+%26+mondo+Linux+%F0%9F%90%A7" alt="Typing SVG" />
   </a>
-
-  <p>
-    Sviluppatore web appassionato di interfacce pulite, programmazione e nuove tecnologie.<br>
-    Costruisco progetti per il web e continuo a esplorare il mondo dello sviluppo software.
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/riccardo-maio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://www.instagram.com/riccardo__maio/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-    <a href="mailto:tuaemail@esempio.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  </p>
-
 </div>
 
----
-
-### 🛠 Linguaggi e Strumenti
-
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-</p>
-
-### 📖 Cosa sto imparando e approfondendo
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/riccardo-maio/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/riccardo__maio/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:tuaemail@esempio.com"><img src="https://img.shields.io/badge/Contattami-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sixtyrich&label=Visite+Profilo&color=F4A261&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### 🚧 Progetti in evidenza
+### 👨‍💻 Chi sono (in breve)
 
-| Progetto | Descrizione | Tecnologie |
-| :--- | :--- | :--- |
-| **[DavinciDocs](https://github.com/Thunder-webdev/DavinciDocs)** | Piattaforma e documentazione web collaborativa. | `HTML` `CSS` `JS` |
-| **[FlappyBird in JS](https://github.com/sixtyrich/FlappyBird_inJS)** | Ricreazione del celebre gioco arcade direttamente nel browser. | `JavaScript` `HTML5 Canvas` |
-| **[Democratic Countries](https://github.com/sixtyrich/regime-democratico)** | Sito informativo dedicato ai paesi e ai sistemi democratici. | `HTML` `CSS` |
-
----
-
-### 📊 Statistiche GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sixtyrich&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Statistiche GitHub di Riccardo"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sixtyrich&layout=compact&langs_count=6&theme=tokyonight" alt="Linguaggi più usati"/>
-</div>
+```javascript
+const riccardo = {
+  ruolo: "Website Developer",
+  posizione: "Italia 🇮🇹",
+  focusAttuale: ["Sviluppo Web", "Python", "Ambienti Linux"],
+  passioni: ["Clean Code", "UI/UX Design", "Open Source"],
+  obbiettivo: "Trasformare idee in progetti web reali e funzionali."
+};
