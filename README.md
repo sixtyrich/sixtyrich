@@ -44,7 +44,7 @@
 
 | Progetto | Descrizione | Tecnologie |
 | :--- | :--- | :--- |
-| **[DavinciDocs](https://github.com/Thunder-webdev/DavinciDocs)** | Piattaforma e documentazione web collaborativa per organizzare contenuti in modo chiaro. | `HTML` `CSS` `JS` |
+| **[DavinciDocs](https://github.com/Helion-IT-Solutions/DavinciDocs)** | Piattaforma e documentazione web collaborativa per organizzare contenuti in modo chiaro. | `HTML` `CSS` `JS` |
 | **[FlappyBird in JS](https://github.com/sixtyrich/FlappyBird_inJS)** | Ricreazione del celebre gioco arcade direttamente nel browser con fisica, ostacoli e collisioni. | `JavaScript` `HTML5 Canvas` |
 | **[Democratic Countries](https://github.com/sixtyrich/regime-democratico)** | Sito informativo dedicato ai paesi e ai sistemi democratici con struttura chiara e ordinata. | `HTML` `CSS` |
 
