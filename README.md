@@ -27,7 +27,6 @@
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 </p>
 
 ### 📖 Cosa sto imparando e approfondendo
@@ -45,7 +44,7 @@
 | Progetto | Descrizione | Tecnologie |
 | :--- | :--- | :--- |
 | **[DavinciDocs](https://github.com/Helion-IT-Solutions/DavinciDocs)** | Piattaforma e documentazione web collaborativa per organizzare contenuti in modo chiaro. | `HTML` `CSS` `JS` |
-| **[FlappyBird in JS](https://github.com/sixtyrich/FlappyBird_inJS)** | Ricreazione del celebre gioco arcade direttamente nel browser con fisica, ostacoli e collisioni. | `JavaScript` `HTML5 Canvas` |
+| **[FlappyBird in JS](https://github.com/sixtyrich/FlappyBird_inJS)** | Ricreazione del celebre gioco arcade direttamente nel browser con fisica, ostacoli e collisioni. | `JavaScript` `HTML` |
 | **[Democratic Countries](https://github.com/sixtyrich/regime-democratico)** | Sito informativo dedicato ai paesi e ai sistemi democratici con struttura chiara e ordinata. | `HTML` `CSS` |
 
 <div align="center">
